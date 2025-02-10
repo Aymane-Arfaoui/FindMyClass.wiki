@@ -1,0 +1,1 @@
+- [US-145: Welcome Page](https://github.com/Aymane-Arfaoui/FindMyClass/issues/145)
