@@ -1,4 +1,4 @@
 AT-1 : HomePage text components are visible.
 
-https://github.com/user-attachments/assets/076cad8f-ae1b-43d4-b078-5030ca4211d1
 
+![AT-1AllTextisVisible-1739147725560-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/564f34b8-e16f-409c-8468-87b0ea99fcf0)
