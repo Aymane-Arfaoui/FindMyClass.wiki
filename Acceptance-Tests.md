@@ -1,4 +1,4 @@
-Acceptance Test GIFs
+# Acceptance Test GIFs
 
 Down below you can find GIFs that run our Acceptance tests
 
@@ -6,6 +6,7 @@ Down below you can find GIFs that run our Acceptance tests
 
 [US-007: Campus Toggle](https://github.com/Aymane-Arfaoui/FindMyClass/issues/7)
 
+## US-145
 Link to [AT-145](https://github.com/Aymane-Arfaoui/FindMyClass/issues/146)
 ![AT1-1739243582104-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/4122ab96-089f-480c-ab8b-7f3be305bdc7)
 
