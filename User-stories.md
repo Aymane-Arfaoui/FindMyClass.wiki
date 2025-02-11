@@ -1,1 +1,3 @@
 - [US-145: Welcome Page](https://github.com/Aymane-Arfaoui/FindMyClass/issues/145)
+- [US-002: Current Location](https://github.com/Aymane-Arfaoui/FindMyClass/issues/2)
+- [US-007: Campus Toggle](https://github.com/Aymane-Arfaoui/FindMyClass/issues/7)
