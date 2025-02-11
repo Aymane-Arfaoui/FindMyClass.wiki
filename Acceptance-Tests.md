@@ -3,6 +3,7 @@ Acceptance Test GIFs
 Down below you can find GIFs that run our Acceptance tests
 
 [US-145: Welcome Page](https://github.com/Aymane-Arfaoui/FindMyClass/issues/145)
+
 [US-007: Campus Toggle](https://github.com/Aymane-Arfaoui/FindMyClass/issues/7)
 
 Link to [AT-145](https://github.com/Aymane-Arfaoui/FindMyClass/issues/146)
