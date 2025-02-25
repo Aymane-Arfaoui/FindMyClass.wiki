@@ -1,3 +1,7 @@
 - [US-145: Welcome Page](https://github.com/Aymane-Arfaoui/FindMyClass/issues/145)
 - [US-002: Current Location](https://github.com/Aymane-Arfaoui/FindMyClass/issues/2)
+- [US-003: Outdoor Directions](https://github.com/Aymane-Arfaoui/FindMyClass/issues/3)
+- [US-004: Shuttle Schedules](https://github.com/Aymane-Arfaoui/FindMyClass/issues/4)
 - [US-007: Campus Toggle](https://github.com/Aymane-Arfaoui/FindMyClass/issues/7)
+- [US-137: Indoor POIs](https://github.com/Aymane-Arfaoui/FindMyClass/issues/137)
+- [US-120: Campus Toggle](https://github.com/Aymane-Arfaoui/FindMyClass/issues/120)
