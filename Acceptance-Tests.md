@@ -7,8 +7,8 @@ Down below you can find GIFs that run our Acceptance tests for our User Stories.
 - [US-003: Outdoor Directions](https://github.com/Aymane-Arfaoui/FindMyClass/issues/3)
 - [US-004: Shuttle Schedules](https://github.com/Aymane-Arfaoui/FindMyClass/issues/4)
 - [US-007: Campus Toggle](https://github.com/Aymane-Arfaoui/FindMyClass/issues/7)
-- [US-137: Indoor POIs](https://github.com/Aymane-Arfaoui/FindMyClass/issues/137)
-- [US-120: Campus Toggle](https://github.com/Aymane-Arfaoui/FindMyClass/issues/120)
+- [US-137: Google Calendar](https://github.com/Aymane-Arfaoui/FindMyClass/issues/137)
+- [US-120: Indoor POIs](https://github.com/Aymane-Arfaoui/FindMyClass/issues/120)
 
 ## US-145
 Links to [AT-145](https://github.com/Aymane-Arfaoui/FindMyClass/issues/146)
