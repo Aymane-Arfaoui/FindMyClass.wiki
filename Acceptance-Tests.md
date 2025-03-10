@@ -12,7 +12,7 @@ Down below you can find GIFs that run our Acceptance tests for our User Stories.
 
 ## US-145
 Links to [AT-145](https://github.com/Aymane-Arfaoui/FindMyClass/issues/146)
-![AT1-1739243582104-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/4122ab96-089f-480c-ab8b-7f3be305bdc7)
+![maestro-record1-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/ea9c684f-2de4-4529-86be-324e92324053)
 
 ## US-002
 Links to [AT-002](https://github.com/Aymane-Arfaoui/FindMyClass/issues/156)
