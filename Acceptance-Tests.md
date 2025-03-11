@@ -16,8 +16,7 @@ Links to [AT-145](https://github.com/Aymane-Arfaoui/FindMyClass/issues/146)
 
 ## US-002
 Links to [AT-002](https://github.com/Aymane-Arfaoui/FindMyClass/issues/156)
-
-![Untitled video](https://github.com/user-attachments/assets/db5c5e85-e692-436e-93f8-6fd99e2905ba)
+![Untitledvideo2-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/a36e4674-675f-48b7-aecd-c84c691fa18d)
 
 ## US-003
 Links to [AT-003](https://github.com/Aymane-Arfaoui/FindMyClass/issues/212)
