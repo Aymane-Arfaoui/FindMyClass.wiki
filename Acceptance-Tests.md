@@ -36,3 +36,6 @@ Links to [AT-137](https://github.com/Aymane-Arfaoui/FindMyClass/issues/210)
 
 ## US-120
 Links to [AT-120](https://github.com/Aymane-Arfaoui/FindMyClass/issues/211)
+![maestro-record_11-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/7df71bad-f887-48fe-9f56-4a656ed74a64)
+
+
