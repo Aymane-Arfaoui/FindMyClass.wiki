@@ -24,6 +24,7 @@ Links to [AT-003](https://github.com/Aymane-Arfaoui/FindMyClass/issues/212)
 
 ## US-004
 Links to [AT-004](https://github.com/Aymane-Arfaoui/FindMyClass/issues/213)
+![Untitledvideo4-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/5d019636-487c-4c25-a02f-465f8d11773f)
 
 ## US-007
 Links to [AT-007](https://github.com/Aymane-Arfaoui/FindMyClass/issues/154)
