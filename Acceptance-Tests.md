@@ -20,9 +20,8 @@ Links to [AT-002](https://github.com/Aymane-Arfaoui/FindMyClass/issues/156)
 ![Untitled video](https://github.com/user-attachments/assets/db5c5e85-e692-436e-93f8-6fd99e2905ba)
 
 ## US-003
-Links to [AT-003](https://github.com/Aym
+Links to [AT-003](https://github.com/Aymane-Arfaoui/FindMyClass/issues/212)
 ![Untitledvideo3-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/7987d02b-03ae-47c9-a44d-969329545a50)
-ane-Arfaoui/FindMyClass/issues/212)
 
 ## US-004
 Links to [AT-004](https://github.com/Aymane-Arfaoui/FindMyClass/issues/213)
