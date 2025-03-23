@@ -9,6 +9,10 @@ Down below you can find GIFs that run our Acceptance tests for our User Stories.
 - [US-007: Campus Toggle](https://github.com/Aymane-Arfaoui/FindMyClass/issues/7)
 - [US-137: Google Calendar](https://github.com/Aymane-Arfaoui/FindMyClass/issues/137)
 - [US-120: Indoor POIs](https://github.com/Aymane-Arfaoui/FindMyClass/issues/120)
+- [US-139: Outdoor Icons (e.g. ATMs)](https://github.com/Aymane-Arfaoui/FindMyClass/issues/139)
+- [US-121: Indoor Navigation](https://github.com/Aymane-Arfaoui/FindMyClass/issues/121)
+- [US-241: Plans updates (e.g. Weather)](https://github.com/Aymane-Arfaoui/FindMyClass/issues/241)
+- [US-279: Task-to-plan](https://github.com/Aymane-Arfaoui/FindMyClass/issues/279)
 
 ## US-145
 Links to [AT-145](https://github.com/Aymane-Arfaoui/FindMyClass/issues/146)
@@ -36,6 +40,22 @@ Links to [AT-137](https://github.com/Aymane-Arfaoui/FindMyClass/issues/210)
 
 ## US-120
 Links to [AT-120](https://github.com/Aymane-Arfaoui/FindMyClass/issues/211)
+
+
+## US-139
+Links to [AT-120](https://github.com/Aymane-Arfaoui/FindMyClass/issues)
 ![maestro-record_11-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/7df71bad-f887-48fe-9f56-4a656ed74a64)
+
+## US-121
+Links to [AT-120](https://github.com/Aymane-Arfaoui/FindMyClass/issues)
+
+
+## US-241
+Links to [AT-120](https://github.com/Aymane-Arfaoui/FindMyClass/issues)
+
+
+## US-279
+Links to [AT-120](https://github.com/Aymane-Arfaoui/FindMyClass/issues)
+
 
 
