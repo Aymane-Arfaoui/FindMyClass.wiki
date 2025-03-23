@@ -43,19 +43,19 @@ Links to [AT-120](https://github.com/Aymane-Arfaoui/FindMyClass/issues/211)
 
 
 ## US-139
-Links to [AT-120](https://github.com/Aymane-Arfaoui/FindMyClass/issues)
+Links to [AT-139](https://github.com/Aymane-Arfaoui/FindMyClass/issues)
 ![maestro-record_11-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/7df71bad-f887-48fe-9f56-4a656ed74a64)
 
 ## US-121
-Links to [AT-120](https://github.com/Aymane-Arfaoui/FindMyClass/issues)
+Links to [AT-121](https://github.com/Aymane-Arfaoui/FindMyClass/issues)
 
 
 ## US-241
-Links to [AT-120](https://github.com/Aymane-Arfaoui/FindMyClass/issues)
+Links to [AT-241](https://github.com/Aymane-Arfaoui/FindMyClass/issues)
 
 
 ## US-279
-Links to [AT-120](https://github.com/Aymane-Arfaoui/FindMyClass/issues)
+Links to [AT-279](https://github.com/Aymane-Arfaoui/FindMyClass/issues)
 
 
 
