@@ -1,3 +1,5 @@
+Down here you can find all of our main User Stories that will constitute the main functioning of our app. Linked to each one is also the issue of the User Story with more details such as acceptance criteria and whatnot.
+
 - [US-145: Welcome Page](https://github.com/Aymane-Arfaoui/FindMyClass/issues/145)
 - [US-002: Current Location](https://github.com/Aymane-Arfaoui/FindMyClass/issues/2)
 - [US-003: Outdoor Directions](https://github.com/Aymane-Arfaoui/FindMyClass/issues/3)
