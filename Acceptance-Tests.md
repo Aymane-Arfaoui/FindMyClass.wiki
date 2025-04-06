@@ -11,7 +11,6 @@ Down below you can find GIFs that run our Acceptance tests for our User Stories.
 - [US-120: Indoor POIs](https://github.com/Aymane-Arfaoui/FindMyClass/issues/120)
 - [US-139: Outdoor Icons (e.g. ATMs)](https://github.com/Aymane-Arfaoui/FindMyClass/issues/139)
 - [US-121: Indoor Navigation](https://github.com/Aymane-Arfaoui/FindMyClass/issues/121)
-- [US-241: Plans updates (e.g. Weather)](https://github.com/Aymane-Arfaoui/FindMyClass/issues/241)
 - [US-279: Task-to-plan](https://github.com/Aymane-Arfaoui/FindMyClass/issues/279)
 
 ## US-145
@@ -48,11 +47,6 @@ Links to [AT-139](https://github.com/Aymane-Arfaoui/FindMyClass/issues)
 
 ## US-121
 Links to [AT-121](https://github.com/Aymane-Arfaoui/FindMyClass/issues)
-
-
-## US-241
-Links to [AT-241](https://github.com/Aymane-Arfaoui/FindMyClass/issues)
-
 
 ## US-279
 Links to [AT-279](https://github.com/Aymane-Arfaoui/FindMyClass/issues)
