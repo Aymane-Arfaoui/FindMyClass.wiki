@@ -90,5 +90,6 @@ Links to [AT-246](https://github.com/Aymane-Arfaoui/FindMyClass/issues/352)
 
 Answer: 
 
-![image](https://github.com/user-attachments/assets/15b15af5-843c-4e9f-b463-2a68b30234f4)
+<img width="389" alt="image" src="https://github.com/user-attachments/assets/c227670a-7421-4bb9-b28b-6fddcfcc94d6" />
+
 
