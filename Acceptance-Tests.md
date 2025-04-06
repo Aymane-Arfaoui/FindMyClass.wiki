@@ -18,6 +18,7 @@ Down below you can find GIFs that run our Acceptance tests for our User Stories.
 - [US-180: Upcoming Classes UI](https://github.com/Aymane-Arfaoui/FindMyClass/issues/180)
 - [US-243: Shortest Path for Classes/Tasks](https://github.com/Aymane-Arfaoui/FindMyClass/issues/243)
 - [US-280: Different Google Calendars Tasks](https://github.com/Aymane-Arfaoui/FindMyClass/issues/280)
+- [US-246: AI Tasks and Route Help](https://github.com/Aymane-Arfaoui/FindMyClass/issues/246)
 
 ## US-145
 Links to [AT-145](https://github.com/Aymane-Arfaoui/FindMyClass/issues/146)
@@ -83,3 +84,5 @@ Links to [AT-243](https://github.com/Aymane-Arfaoui/FindMyClass/issues/351)
 Links to [AT-280](https://github.com/Aymane-Arfaoui/FindMyClass/issues/353)
 ![AT-280](https://github.com/user-attachments/assets/b3f07809-2732-4b8e-8217-f1284760238f)
 
+## US-246
+Links to [AT-246](https://github.com/Aymane-Arfaoui/FindMyClass/issues/352)
