@@ -89,5 +89,6 @@ Links to [AT-246](https://github.com/Aymane-Arfaoui/FindMyClass/issues/352)
 ![maestro-record3-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/2ad82386-57ea-4e47-8c4d-bd29e7d62e54)
 
 Answer: 
+
 ![image](https://github.com/user-attachments/assets/15b15af5-843c-4e9f-b463-2a68b30234f4)
 
