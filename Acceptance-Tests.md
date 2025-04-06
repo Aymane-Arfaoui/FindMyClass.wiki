@@ -86,3 +86,4 @@ Links to [AT-280](https://github.com/Aymane-Arfaoui/FindMyClass/issues/353)
 
 ## US-246
 Links to [AT-246](https://github.com/Aymane-Arfaoui/FindMyClass/issues/352)
+![maestro-record3-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/2ad82386-57ea-4e47-8c4d-bd29e7d62e54)
