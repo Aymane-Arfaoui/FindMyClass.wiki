@@ -16,3 +16,4 @@ Down here you can find all of our main User Stories that will constitute the mai
 - [US-180: Upcoming Classes UI](https://github.com/Aymane-Arfaoui/FindMyClass/issues/180)
 - [US-243: Shortest Path for Classes/Tasks](https://github.com/Aymane-Arfaoui/FindMyClass/issues/243)
 - [US-280: Different Google Calendars Tasks](https://github.com/Aymane-Arfaoui/FindMyClass/issues/280)
+- [US-246: AI Tasks and Route Help](https://github.com/Aymane-Arfaoui/FindMyClass/issues/246)
