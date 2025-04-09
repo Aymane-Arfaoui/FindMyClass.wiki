@@ -12,7 +12,7 @@ In this part, on top of the GIFs in the Acceptance tests phase, we can find some
 
 ![accessibilityuser6and297-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/0f1a48ba-dc2b-444f-ac94-079b73f7cbba)
 
-## Weather Feature (this is related to [#304](https://github.com/Aymane-Arfaoui/FindMyClass/issues/6)):
+## Weather Feature (this is related to [#247](https://github.com/Aymane-Arfaoui/FindMyClass/issues/247)):
 
 ![weatherFeature-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/f0f3dcf2-73c2-4c25-bcb5-d902c99e3552)
 
@@ -20,7 +20,7 @@ In this part, on top of the GIFs in the Acceptance tests phase, we can find some
 
 ![Profile179andDarktheme011-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/9eca71a5-8e83-4f3d-969b-342842c4edf7)
 
-## AI assistant and Smart Planner (this is related to [#111](https://github.com/Aymane-Arfaoui/FindMyClass/issues/6) and [#111](https://github.com/Aymane-Arfaoui/FindMyClass/issues/6)):
+## AI assistant and Smart Planner (this is related to [#246](https://github.com/Aymane-Arfaoui/FindMyClass/issues/246), [#247](https://github.com/Aymane-Arfaoui/FindMyClass/issues/247) and [#248](https://github.com/Aymane-Arfaoui/FindMyClass/issues/248)):
 
 ![Feature6-ezgif com-video-to-gif-converter (1) (1)](https://github.com/user-attachments/assets/712fd579-c657-4250-bab8-468de223d739)
 
