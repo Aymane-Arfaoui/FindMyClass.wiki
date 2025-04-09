@@ -22,6 +22,7 @@ In this part, on top of the GIFs in the Acceptance tests phase, we can find some
 
 ## AI assistant and Smart Planner (this is related to [#111](https://github.com/Aymane-Arfaoui/FindMyClass/issues/6) and [#111](https://github.com/Aymane-Arfaoui/FindMyClass/issues/6)):
 
+![Feature6-ezgif com-video-to-gif-converter (1) (1)](https://github.com/user-attachments/assets/712fd579-c657-4250-bab8-468de223d739)
 
 
 
